@@ -25,6 +25,7 @@ When running the container *make sure to mount the data directory* so data added
 ```bash
 sudo docker run --mount type=bind,source="$(pwd)/data",target=/app/data -it --name trshbot trshbot
 ```
+If you used `ENTRYPOINT` then once the container is running, type `node trshbot.js` in the command line to run the bot.
 
 ## Killing the Container
 If you used `ENTRYPOINT` simply type `exit` in the command line.
