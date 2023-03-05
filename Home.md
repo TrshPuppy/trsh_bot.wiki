@@ -68,4 +68,4 @@ This allows the Twitch streamer and chat to save quotes from the stream and retr
 Then, anyone can type `!quote` to retrieve a random quote or `!quote <author name>` to get a random quote from a specific author. The retrieved quote will then be pasted in the chat by trshbot.
 
 ## Fifth (Optional):
-Download and use Docker to run trshbot in a containerized environment. See [Docker Setup](wiki/Docker Setup) .
+Download and use Docker to run trshbot in a containerized environment. See [[Doker Setup|Docker Setup]] .
