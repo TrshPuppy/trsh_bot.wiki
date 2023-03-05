@@ -3,7 +3,7 @@
 This Twitch bot uses [docker](https://www.docker.com/) to run securely within a containerized environment. As long as you have docker installed on the system you wish to run trsh_bot on, this should work for you.
 
 ## Dockerfile:
-See the Dockerfile [here](rshpuppy/trsh_bot/Dockerfile).
+See the Dockerfile [here](trshpuppy/trsh_bot/Dockerfile).
 The Dockerfile is written in order to give you command line access to run trsh_bot once the container is built and running via the `ENTRYPOINT` command. Alternatively, you can use `CMD` and trsh_bot will run once the container is started.
 ```Dockerfile
 #syntax=docker/dockerfile:1
