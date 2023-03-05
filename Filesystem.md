@@ -44,8 +44,8 @@ Once you have your credentials, edit this file to look like this:
     "BOT_USERNAME": <your bot's username here>,
     "KEYWORD": <a keyword of your choice (used in messages.js)>,
     "MODLIST": [
-      "moderator-username1",
-      "moderator_username2",
+      <your twitch username>,
+      <username of a moderator on your channel>,
       "moderator_username3"
     ]
   }
