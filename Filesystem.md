@@ -25,7 +25,7 @@ Then, anyone can type `!quote` to retrieve a random quote or `!quote <author nam
 NOTE: the plan is to also use sqlite for this in the future...
 
 ## API JSON
-This is a JSON file (`/data/api.json) where your OAuth credentials need to be stored. As with the quotes JSON, this file will be created by trshbot but will be empty. **It is your job to fill it with your OAuth credentials** (see [[here|OAuth]] for instructions on how to get your credentials from Twitch).
+This is a JSON file (`/data/api.json`) where your OAuth credentials need to be stored. As with the quotes JSON, this file will be created by trshbot but will be empty. **It is your job to fill it with your OAuth credentials** (see [[here|OAuth]] for instructions on how to get your credentials from Twitch).
 
 Once you have your credentials, edit this file to look like this:
 ```JSON
