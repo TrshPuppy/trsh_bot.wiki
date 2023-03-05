@@ -1,20 +1,21 @@
-# Welcome to the trsh_bot wiki!
+# Getting Started:
+**Welcome to the trsh_bot wiki!**
+
 This is where I'll document how to install and use your own version of this Twitch bot, etc.
 
-
-## Getting Started:
 Cloning this repo will not give you a functional Twitch bot out of the box! There are some steps which need to be taken first:
-### First:
+
+## First:
 See [[here|Initialize]] to initialize the project.
 
-### Second:
+## Second:
 Install [[these|Dependencies]] dependencies.
 
-### Third:
+## Third:
 Make sure to [[configure your OAuth|OAuth]] correctly!
 
-### Fourth:
+## Fourth:
 Help trshbot [[create the filesystem|Filesystem]].
 
-### Fifth (Optional):
+## Fifth (Optional):
 Download and use Docker to run trshbot in a containerized environment. See [[Docker Setup|Docker Setup]] .
