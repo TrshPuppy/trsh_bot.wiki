@@ -21,7 +21,7 @@ ENTRYPOINT ["bin/bash"]
 ```bash
 sudo docker build -t trshbot .
 ```
-When running the container *make sure to mount the data directory* so data added/manipulated in the database during runtime persists when the container is killed.
+When running the container *make sure to mount the data directory* so data added/manipulated in the databases during runtime persists when the container is killed.
 ```bash
 sudo docker run --mount type=bind,source="$(pwd)/data",target=/app/data -it --name trshbot trshbot
 ```
