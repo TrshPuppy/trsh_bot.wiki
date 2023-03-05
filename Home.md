@@ -5,20 +5,10 @@ This is where I'll document how to install and use your own version of this Twit
 ## Getting Started:
 Cloning this repo will not give you a functional Twitch bot out of the box! There are some steps which need to be taken first:
 ### First:
-run ``npm init`` to initialize the project with `node` and `node_modules` etc.
+See [[here|Initialize]] to initialize the project.
 
 ### Second:
-#### Start script:
-Go to the newly created `package.json` and make sure this start script is present:
-```JSON
-"scripts": {
-    "start": "node trshbot.js",
-  }
-```
-#### Type:module
-While in the `package.json` make sure `"type":"module"` is present at the root of the JSON object.
-
-### Third:
+Install [[these|Dependencies]] dependencies.
 Use `npm` to install the following packages:
 1. `npm install tmi.js`
 2. `npm install pos`
@@ -68,4 +58,4 @@ This allows the Twitch streamer and chat to save quotes from the stream and retr
 Then, anyone can type `!quote` to retrieve a random quote or `!quote <author name>` to get a random quote from a specific author. The retrieved quote will then be pasted in the chat by trshbot.
 
 ## Fifth (Optional):
-Download and use Docker to run trshbot in a containerized environment. See [[Doker Setup|Docker Setup]] .
+Download and use Docker to run trshbot in a containerized environment. See [[Docker Setup|Docker Setup]] .
