@@ -35,8 +35,8 @@ Once you have your credentials, edit this file to look like this:
   "CLIENT_SECRET": <your client secret here>,
   "REDIRECT_URI": "http://localhost:3000",
   "REFRESH_TOKEN": <your refresh token here>,
-  "OA_EXPIRE": "",
-  "LAST_REFRESH": "",
+  "OA_EXPIRE": 0,
+  "LAST_REFRESH": 0,
   "Bot": {
     "PREFIX": "!",
     "CHANNEL": <your Twitch channel name here>,
@@ -45,8 +45,8 @@ Once you have your credentials, edit this file to look like this:
     "KEYWORD": <a keyword of your choice (used in messages.js)>,
     "MODLIST": [
       <your twitch username>,
-      <username of a moderator on your channel>,
-      "moderator_username3"
+      "username of a moderator on your channel",
+      "moderator_username2"
     ]
   }
 }
