@@ -1,4 +1,4 @@
-# Twitch OAuth Process:
+# Twitch OAuth Process
 In order to use this Twitch chat bot, you need to go through Twitch's OAuth process. You can see their documentation [here](https://dev.twitch.tv/docs/authentication/getting-tokens-oauth/). 
 
 Here are the things you absolutely need for trshbot to work in your Twitch chat:
