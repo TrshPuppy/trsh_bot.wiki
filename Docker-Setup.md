@@ -36,3 +36,5 @@ If you used `CMD` then kill trshbot from outside the container using:
 ```bash
 sudo docker kill trshbot
 ```
+
+[[Back to Home|Home]]
