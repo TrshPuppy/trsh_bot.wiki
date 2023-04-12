@@ -42,7 +42,8 @@ Once you have your credentials, edit this file to look like this:
     "CHANNEL": <your Twitch channel name here>,
     "STREAMER_NICK": "This is the name you want the bot to refer to you as in chat",
     "BOT_USERNAME": <your bot's username here>,
-    "KEYWORD": <a keyword of your choice (used in messages.js)>,
+    "KEYWORD_PLURAL": <the plural form of your keyword, to replace random words in chat messages (see message.js)>,
+    "KEYWORD_SINGULAR": <the singular version of your keyword>,
     "MODLIST": [
       <your twitch username>,
       "username of a moderator on your channel",
