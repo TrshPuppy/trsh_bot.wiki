@@ -28,6 +28,8 @@ sudo docker run --mount type=bind,source="$(pwd)/data",target=/app/data -it --na
 ```
 If you used `ENTRYPOINT` then once the container is running, type `node trshbot.js` in the command line to run the bot.
 
+If you used `CMD' then trshbot will run on her own without you needing command line access in the container.
+
 ## Killing the Container
 If you used `ENTRYPOINT` simply type `exit` in the command line.
 If you used `CMD` then kill trshbot from outside the container using:
